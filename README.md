@@ -33,5 +33,3 @@ X Development MAGIC LAB is a place for a good, positive, honest work environment
 If you see behaviour that goes against this code of conduct, please let the project administrators know through the organization's GitHub page so it can be looked into fairly.
 
 **Organization:** X-Development-MAGIC-LAB
-
-# scaling-bassoon
